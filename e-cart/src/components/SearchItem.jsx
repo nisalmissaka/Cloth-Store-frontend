@@ -5,5 +5,4 @@ function SearchItem() {
     <div>SearchItem</div>
   )
 }
-
 export default SearchItem
